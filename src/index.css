@@ -1,0 +1,50 @@
+/* Global styles for SkillPath */
+
+/* reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9fafb;
+  color: #111827;
+}
+
+/* make images responsive by default */
+img {
+  max-width: 100%;
+}
+
+/* ---- Responsive Navbar ---- */
+
+/* on mobile screens, show the hamburger button */
+@media (max-width: 640px) {
+  /* i'm targeting the hamburger button by its element type inside the nav */
+  nav button {
+    display: block !important;
+  }
+
+  /* hide the nav links by default on mobile
+     when menuOpen is true, App.jsx sets display: flex inline,
+     which will override this */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding: 10px 0;
+    gap: 12px !important;
+  }
+}
+
+/* ---- Hover effects ---- */
+
+a:hover {
+  opacity: 0.85;
+}
+
+button:hover {
+  opacity: 0.9;
+}
