@@ -63,3 +63,11 @@ npm run dev
 - **React Router** — BrowserRouter, Routes, Route, Link, useNavigate
 - **defaultProps** — HeroSection and FeatureCard have default values
 - **Layout Composition** — Navbar + page content + Footer on every page
+
+## 🛠️Technologies Used
+
+- **React**
+- **Vite**
+- **React Router DOM**
+- **JavaScript (ES6+)**
+- **CSS3**
